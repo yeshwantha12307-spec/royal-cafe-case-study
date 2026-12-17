@@ -3,7 +3,6 @@
 > **From Temple Town Storytelling to Production Next.js 15**: A full breakdown of how we migrated, choreographed, debugged, and deployed **Royal Cafe** (`80 Feet Road, KK Nagar, Madurai 625020`) into a responsive Next.js App Router experience with zero backend database overhead and instant WhatsApp ordering.
 
 - **Live Production URL**: [https://royal-cafe-pi.vercel.app](https://royal-cafe-pi.vercel.app)
-- **GitHub Repository**: [https://github.com/yeshwantha12307-spec/royal-cafe](https://github.com/yeshwantha12307-spec/royal-cafe)
 - **Contact & Order Line**: `+91 86674 68455` (`https://wa.me/918667468455`)
 
 ---
